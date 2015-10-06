@@ -1,6 +1,8 @@
 # Arctic Zephyr: From Ashes
 Based on: Arctic: Zephyr developed by Jurialmunkey
+
 Also Based On: Arctic: Zephyr for Emby developed by im85288 and badaas
+
 Curator: Guardian Hope (on behalf of [NortheBridge](https://northebridge.com/systems/oss/arcticzephyr))
 
 ## Introduction
