@@ -3,7 +3,7 @@ Based on: Arctic: Zephyr developed by Jurialmunkey
 
 Also Based On: Arctic: Zephyr for Emby developed by im85288 and badaas
 
-Long Term Support (LTS) By: Guardian Hope (on behalf of [NortheBridge](https://northebridge.com/systems/oss/arcticzephyr))
+Curator: Guardian Hope (on behalf of [NortheBridge](https://northebridge.com/systems/oss/arcticzephyr))
 
 ## Introduction
 _**Arctic Zephyr: From Ashes (AZ:FA)**_ is the fourth iteration of Jurialmunkey's [Kodi](http://kodi.tv) theme and is intended to be the successor to _**Arctic Zephyr: Exploded (AZ:E)**_. Like its predecessor, _Exploded_, _From Ashes_ aims to remain a clean, minimal, light, and elegant theme that may help ease the transition for those who are used to Microsoft's Windows Media Center and are now forced to migrate to [Kodi](kodi.tv). Unlike Jurialmunkey's base theme, From Ashes follows its predecessor's footsteps in primarily being aimed at users who have opted to use [Emby Server](http://emby.media) for their media library.
